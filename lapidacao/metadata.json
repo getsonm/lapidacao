@@ -1,0 +1,8 @@
+{
+  "name": "lapidacao",
+  "description": "Plataforma B2C e B2B para ouro de investimento certificado, alta joalheria 18k e pedras preciosas com trava de cotação e conformidade PLD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
